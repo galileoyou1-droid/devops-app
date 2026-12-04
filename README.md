@@ -4,3 +4,4 @@
 
 ## สมาชิกทีม
 - Phatsakon Chomaup
+- weraphat jeenkitman
